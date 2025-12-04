@@ -1,0 +1,13 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:TexController.ViewModels"
+             x:DataType="vm:DisciplineViewModel">
+  <DataGrid ItemsSource="{Binding Disciplines}" AutoGenerateColumns="False" Margin="10">
+    <DataGrid.Columns>
+      <DataGridTextColumn Header="Код" Binding="{Binding Code}" />
+      <DataGridTextColumn Header="Часы" Binding="{Binding Hours}" />
+      <DataGridTextColumn Header="Название" Binding="{Binding Name}" />
+      <DataGridTextColumn Header="Исполнитель" Binding="{Binding Executor_Dept}" />
+    </DataGrid.Columns>
+  </DataGrid>
+</UserControl>

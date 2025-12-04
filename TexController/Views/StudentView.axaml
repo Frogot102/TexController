@@ -1,0 +1,14 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:TexController.ViewModels"
+             x:Class="TexController.Views.StudentView"
+             x:DataType="vm:StudentViewModel">
+  <DataGrid ItemsSource="{Binding Students}" AutoGenerateColumns="False" Margin="10">
+    <DataGrid.Columns>
+      <DataGridTextColumn Header="Рег. номер" Binding="{Binding Reg_Number}" />
+      <DataGridTextColumn Header="Специальность" Binding="{Binding Speciality_Code}" />
+      <DataGridTextColumn Header="ФИО" Binding="{Binding Fio}" />
+      <DataGridTextColumn Header="Роль" Binding="{Binding RoleId}" />
+    </DataGrid.Columns>
+  </DataGrid>
+</UserControl>

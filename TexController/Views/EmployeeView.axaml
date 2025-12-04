@@ -1,0 +1,17 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:TexController.ViewModels"
+             x:Class="TexController.Views.EmployeeView"
+             x:DataType="vm:EmployeeViewModel">
+  <DataGrid ItemsSource="{Binding Employees}" AutoGenerateColumns="False" Margin="10">
+    <DataGrid.Columns>
+      <DataGridTextColumn Header="Таб. №" Binding="{Binding Tab_Number}" />
+      <DataGridTextColumn Header="Кафедра" Binding="{Binding Dept_Code}" />
+      <DataGridTextColumn Header="ФИО" Binding="{Binding Fio}" />
+      <DataGridTextColumn Header="Должность" Binding="{Binding Position}" />
+      <DataGridTextColumn Header="Зарплата" Binding="{Binding Salary}" />
+      <DataGridTextColumn Header="Руководитель" Binding="{Binding Chief}" />
+      <DataGridTextColumn Header="Роль" Binding="{Binding RoleId}" />
+    </DataGrid.Columns>
+  </DataGrid>
+</UserControl>

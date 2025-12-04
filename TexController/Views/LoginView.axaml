@@ -1,0 +1,23 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:TexController.ViewModels"
+             x:Class="TexController.Views.LoginView"
+             x:DataType="vm:LoginViewModel"
+             Background="LightBlue">
+  <StackPanel Margin="30" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="10">
+    <TextBlock Text="Login in system" FontSize="24" FontWeight="Bold" />
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Login:" Width="80" VerticalAlignment="Center" />
+      <TextBox Width="200" Text="{Binding Login}" />
+    </StackPanel>
+    <StackPanel Orientation="Horizontal" Spacing="10">
+      <TextBlock Text="Password:" Width="80" VerticalAlignment="Center" />
+      <TextBox Width="200" Text="{Binding Password}" PasswordChar="*"/>
+    </StackPanel>
+    <TextBlock Text="{Binding ErrorMessage}" Foreground="Red" />
+    <StackPanel Orientation="Horizontal" Spacing="10" HorizontalAlignment="Center">
+      <Button Content="Connect" Click="OnLoginClick"/>
+      <Button Content="As guest" Click="OnGuestClick"/>
+    </StackPanel>
+  </StackPanel>
+</UserControl>

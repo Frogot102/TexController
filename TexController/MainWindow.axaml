@@ -1,0 +1,10 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="TexController.MainWindow"
+        xmlns:vm="using:TexController.ViewModels"
+        x:DataType="vm:LoginViewModel"
+        Title="TexController"
+        Width="800" Height="600">
+  <!-- ѕросто укажите, что контент окна прив€зан к DataContext -->
+  <ContentControl Content="{Binding}" />
+</Window>
